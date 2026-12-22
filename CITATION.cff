@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "ClickArabi Cairo Commercial Rent Dataset"
+abstract: "District-level commercial rent benchmarks for Greater Cairo (offices, clinics, warehouses, nursery villas), hand-collected from live listings with sources, listing counts and caveats per row."
+authors:
+  - name: "ClickArabi"
+url: "https://clickarabi.com/cairo-commercial-rent"
+license: CC-BY-4.0
+version: "2026-12"
+date-released: "2026-12-21"
